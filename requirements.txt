@@ -1,0 +1,9 @@
+# No pip dependencies -- this project uses only the Python standard library.
+#
+# The one external requirement is Ollama (a separate app, not a pip package),
+# running locally with the gemma2:2b model pulled:
+#
+#   1. Install Ollama:  https://ollama.com
+#   2. Pull the model:  ollama pull gemma2:2b
+#
+# That's it. `python agent.py` then runs with nothing to `pip install`.

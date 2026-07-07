@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# runtime state -- the agent writes what it learns here; it's regenerated,
+# not source code, so it shouldn't be committed
+agent_memory.json
+test_memory.json
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# virtual environments
+venv/
+.venv/
+env/
+
+# private research notes -- internal CRYSTAL architecture extraction,
+# NOT part of this public project. Keep it out of the repo.
+CONCEPT_EXTRACTION.md
